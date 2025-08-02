@@ -1,0 +1,101 @@
+Request_ID,Customer_Name,Refund_Type,Amount,Submitted_By,Status,Finance_Validation,Manager_Approval,CMT_Action,P2P_Confirmation
+1001,Laila Noor,Excess Payment,98.77,Agent_B,Submitted,Pending,Pending,Pending,Pending
+1002,Fatima Ali,Excess Payment,1369.56,Agent_C,Submitted,Pending,Pending,Pending,Pending
+1003,John Smith,Excess Payment,232.71,Agent_A,Submitted,Rejected,Pending,Pending,Pending
+1004,Omar Khalid,Excess Payment,1446.24,Agent_C,Submitted,Rejected,Pending,Pending,Pending
+1005,Fatima Ali,Device Return,1199.07,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1006,Ahmed Hassan,Device Return,353.19,Agent_B,Submitted,Pending,Pending,Pending,Pending
+1007,Sara Jones,Excess Payment,750.01,Agent_B,Submitted,Rejected,Pending,Pending,Pending
+1008,Mohamed Zaki,Excess Payment,1472.98,Agent_C,Submitted,Pending,Pending,Pending,Pending
+1009,John Smith,Device Return,1667.34,Agent_C,Submitted,Validated,Rejected,Pending,Pending
+1010,Fatima Ali,Excess Payment,139.36,Agent_A,Validated by Finance,Validated,Pending,Pending,Pending
+1011,Mohamed Zaki,Excess Payment,1739.64,Agent_B,Paid,Validated,Approved,Reversed,Paid
+1012,Laila Noor,Device Return,367.18,Agent_B,Submitted,Pending,Pending,Pending,Pending
+1013,Laila Noor,Excess Payment,1237.81,Agent_A,Submitted,Rejected,Pending,Pending,Pending
+1014,Fatima Ali,Device Return,789.94,Agent_C,Submitted,Rejected,Pending,Pending,Pending
+1015,Laila Noor,Device Return,1693.56,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1016,Mohamed Zaki,Device Return,832.27,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1017,Fatima Ali,Device Return,821.48,Agent_C,Validated by Finance,Validated,Pending,Pending,Pending
+1018,Ahmed Hassan,Excess Payment,530.92,Agent_C,Submitted,Rejected,Pending,Pending,Pending
+1019,Laila Noor,Device Return,1800.75,Agent_B,Validated by Finance,Validated,Pending,Pending,Pending
+1020,Fatima Ali,Device Return,227.27,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1021,Laila Noor,Excess Payment,1594.55,Agent_B,Submitted,Rejected,Pending,Pending,Pending
+1022,Sara Jones,Device Return,1211.98,Agent_B,Submitted,Rejected,Pending,Pending,Pending
+1023,Omar Khalid,Excess Payment,1376.55,Agent_A,Submitted,Rejected,Pending,Pending,Pending
+1024,Mohamed Zaki,Device Return,267.53,Agent_B,Submitted,Pending,Pending,Pending,Pending
+1025,John Smith,Device Return,1945.18,Agent_A,Submitted,Rejected,Pending,Pending,Pending
+1026,Mohamed Zaki,Device Return,1691.26,Agent_C,Submitted,Rejected,Pending,Pending,Pending
+1027,Fatima Ali,Device Return,1536.9,Agent_C,Submitted,Rejected,Pending,Pending,Pending
+1028,Omar Khalid,Device Return,1002.78,Agent_A,Paid,Validated,Approved,Reversed,Paid
+1029,Fatima Ali,Excess Payment,519.7,Agent_C,Submitted,Pending,Pending,Pending,Pending
+1030,Laila Noor,Device Return,1641.25,Agent_C,Submitted,Pending,Pending,Pending,Pending
+1031,Laila Noor,Device Return,1896.35,Agent_A,Submitted,Validated,Rejected,Pending,Pending
+1032,Mohamed Zaki,Device Return,1930.51,Agent_C,Submitted,Rejected,Pending,Pending,Pending
+1033,Laila Noor,Device Return,828.03,Agent_C,Submitted,Rejected,Pending,Pending,Pending
+1034,Sara Jones,Device Return,285.96,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1035,John Smith,Excess Payment,1197.46,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1036,Fatima Ali,Excess Payment,1815.57,Agent_B,Submitted,Pending,Pending,Pending,Pending
+1037,Ahmed Hassan,Device Return,467.76,Agent_A,Submitted,Rejected,Pending,Pending,Pending
+1038,Fatima Ali,Device Return,1624.62,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1039,Laila Noor,Device Return,740.88,Agent_B,Submitted,Validated,Rejected,Pending,Pending
+1040,John Smith,Excess Payment,168.19,Agent_C,Validated by Finance,Validated,Pending,Pending,Pending
+1041,Fatima Ali,Excess Payment,420.91,Agent_B,Submitted,Pending,Pending,Pending,Pending
+1042,Fatima Ali,Device Return,952.12,Agent_A,Submitted,Validated,Rejected,Pending,Pending
+1043,John Smith,Excess Payment,1321.68,Agent_C,Submitted,Pending,Pending,Pending,Pending
+1044,Mohamed Zaki,Excess Payment,374.31,Agent_B,Validated by Finance,Validated,Pending,Pending,Pending
+1045,Mohamed Zaki,Device Return,1809.76,Agent_A,Validated by Finance,Validated,Pending,Pending,Pending
+1046,Sara Jones,Device Return,1856.71,Agent_B,Paid,Validated,Approved,Reversed,Paid
+1047,Laila Noor,Device Return,351.85,Agent_B,Submitted,Pending,Pending,Pending,Pending
+1048,Omar Khalid,Excess Payment,1508.55,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1049,Omar Khalid,Excess Payment,160.92,Agent_C,Submitted,Pending,Pending,Pending,Pending
+1050,John Smith,Excess Payment,1366.66,Agent_A,Validated by Finance,Validated,Pending,Pending,Pending
+1051,Omar Khalid,Excess Payment,1178.89,Agent_A,Submitted,Rejected,Pending,Pending,Pending
+1052,Sara Jones,Device Return,1872.68,Agent_A,Submitted,Rejected,Pending,Pending,Pending
+1053,Fatima Ali,Device Return,821.78,Agent_C,Submitted,Rejected,Pending,Pending,Pending
+1054,Sara Jones,Device Return,1861.59,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1055,Omar Khalid,Excess Payment,192.86,Agent_A,Submitted,Rejected,Pending,Pending,Pending
+1056,Fatima Ali,Device Return,1767.69,Agent_A,Paid,Validated,Approved,Reversed,Paid
+1057,Fatima Ali,Device Return,1675.8,Agent_C,Submitted,Validated,Rejected,Pending,Pending
+1058,Mohamed Zaki,Excess Payment,1352.33,Agent_C,Submitted,Validated,Rejected,Pending,Pending
+1059,John Smith,Excess Payment,565.71,Agent_A,Submitted,Rejected,Pending,Pending,Pending
+1060,Ahmed Hassan,Device Return,1229.42,Agent_C,Validated by Finance,Validated,Pending,Pending,Pending
+1061,Laila Noor,Device Return,1035.55,Agent_B,Submitted,Pending,Pending,Pending,Pending
+1062,Laila Noor,Device Return,1667.23,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1063,Mohamed Zaki,Excess Payment,1292.37,Agent_B,Submitted,Pending,Pending,Pending,Pending
+1064,Omar Khalid,Device Return,1143.77,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1065,Omar Khalid,Excess Payment,1677.46,Agent_C,Submitted,Rejected,Pending,Pending,Pending
+1066,Sara Jones,Excess Payment,131.57,Agent_B,Submitted,Pending,Pending,Pending,Pending
+1067,Fatima Ali,Excess Payment,1350.52,Agent_B,Submitted,Rejected,Pending,Pending,Pending
+1068,Omar Khalid,Excess Payment,1855.24,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1069,Sara Jones,Excess Payment,399.75,Agent_B,Submitted,Validated,Rejected,Pending,Pending
+1070,Mohamed Zaki,Excess Payment,570.27,Agent_C,Submitted,Pending,Pending,Pending,Pending
+1071,Mohamed Zaki,Excess Payment,1724.26,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1072,Ahmed Hassan,Device Return,1650.05,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1073,Laila Noor,Excess Payment,827.01,Agent_B,Submitted,Pending,Pending,Pending,Pending
+1074,Ahmed Hassan,Device Return,1375.06,Agent_C,Validated by Finance,Validated,Pending,Pending,Pending
+1075,John Smith,Device Return,398.21,Agent_B,Submitted,Pending,Pending,Pending,Pending
+1076,Omar Khalid,Device Return,724.09,Agent_B,Submitted,Validated,Rejected,Pending,Pending
+1077,Omar Khalid,Excess Payment,801.13,Agent_C,Submitted,Pending,Pending,Pending,Pending
+1078,John Smith,Device Return,53.3,Agent_C,Submitted,Rejected,Pending,Pending,Pending
+1079,Ahmed Hassan,Device Return,186.45,Agent_C,Submitted,Validated,Rejected,Pending,Pending
+1080,Ahmed Hassan,Excess Payment,1453.52,Agent_B,Submitted,Rejected,Pending,Pending,Pending
+1081,Laila Noor,Device Return,686.06,Agent_C,Submitted,Validated,Rejected,Pending,Pending
+1082,Fatima Ali,Excess Payment,869.87,Agent_B,Submitted,Rejected,Pending,Pending,Pending
+1083,Omar Khalid,Device Return,841.85,Agent_A,Paid,Validated,Approved,Reversed,Paid
+1084,Fatima Ali,Device Return,1582.23,Agent_C,Submitted,Rejected,Pending,Pending,Pending
+1085,Sara Jones,Device Return,912.21,Agent_A,Submitted,Rejected,Pending,Pending,Pending
+1086,Mohamed Zaki,Excess Payment,1334.76,Agent_B,Submitted,Rejected,Pending,Pending,Pending
+1087,John Smith,Excess Payment,1361.95,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1088,John Smith,Excess Payment,527.44,Agent_B,Submitted,Rejected,Pending,Pending,Pending
+1089,Sara Jones,Device Return,1777.97,Agent_C,Submitted,Pending,Pending,Pending,Pending
+1090,Sara Jones,Device Return,525.77,Agent_C,Submitted,Rejected,Pending,Pending,Pending
+1091,Mohamed Zaki,Excess Payment,1567.92,Agent_A,Submitted,Pending,Pending,Pending,Pending
+1092,John Smith,Excess Payment,1839.07,Agent_A,Validated by Finance,Validated,Pending,Pending,Pending
+1093,Mohamed Zaki,Device Return,1351.78,Agent_C,Submitted,Rejected,Pending,Pending,Pending
+1094,Mohamed Zaki,Device Return,1244.67,Agent_C,Submitted,Rejected,Pending,Pending,Pending
+1095,Mohamed Zaki,Device Return,1799.56,Agent_C,Paid,Validated,Approved,Reversed,Paid
+1096,Ahmed Hassan,Excess Payment,1687.73,Agent_B,Submitted,Rejected,Pending,Pending,Pending
+1097,Laila Noor,Excess Payment,585.47,Agent_A,Submitted,Rejected,Pending,Pending,Pending
+1098,Fatima Ali,Device Return,704.9,Agent_C,Submitted,Pending,Pending,Pending,Pending
+1099,Fatima Ali,Excess Payment,796.92,Agent_A,Submitted,Rejected,Pending,Pending,Pending
+1100,John Smith,Device Return,844.82,Agent_C,Paid,Validated,Approved,Reversed,Paid
